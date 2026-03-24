@@ -19,7 +19,7 @@ const AboutSection = () => {
   ];
 
   return (
-    <section id="about" className="py-24 bg-muted/30">
+    <section id="about" className="py-24 bg-card/30">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
@@ -49,7 +49,7 @@ const AboutSection = () => {
 
           <div className="grid grid-cols-2 gap-4">
             {stats.map((s, i) => (
-              <div key={i} className="glass rounded-2xl p-8 text-center hover:border-primary/30 transition-all">
+              <div key={i} className="rounded-2xl p-8 text-center bg-card/50 backdrop-blur-sm border border-border/40 hover:border-primary/30 transition-all hover:shadow-lg hover:shadow-primary/5">
                 <div className="text-3xl md:text-4xl font-display font-bold text-gradient mb-2">
                   {s.value}
                 </div>

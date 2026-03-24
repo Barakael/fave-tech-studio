@@ -1,11 +1,9 @@
 import { useState } from "react";
 import { useLang } from "@/contexts/LanguageContext";
-import { useTheme } from "@/contexts/ThemeContext";
-import { Sun, Moon, Globe, Menu, X } from "lucide-react";
+import { Globe, Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const { lang, toggleLang, t } = useLang();
-  const { isDark, toggleTheme } = useTheme();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const links = [
@@ -22,7 +20,6 @@ const Navbar = () => {
           FAVE Technologies
         </a>
 
-        {/* Desktop links */}
         <div className="hidden md:flex items-center gap-8">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
@@ -36,18 +33,13 @@ const Navbar = () => {
             <Globe className="w-4 h-4" />
             {lang === "en" ? "SW" : "EN"}
           </button>
-          <button onClick={toggleTheme} className="p-2 rounded-md text-muted-foreground hover:text-primary hover:bg-accent transition-colors">
-            {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-          </button>
         </div>
 
-        {/* Mobile menu button */}
         <button onClick={() => setMobileOpen(!mobileOpen)} className="md:hidden p-2 text-muted-foreground">
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
       </div>
 
-      {/* Mobile menu */}
       {mobileOpen && (
         <div className="md:hidden glass border-t border-border px-4 pb-4 space-y-3">
           {links.map((l) => (
@@ -59,9 +51,6 @@ const Navbar = () => {
             <button onClick={toggleLang} className="flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium text-muted-foreground hover:text-primary hover:bg-accent">
               <Globe className="w-4 h-4" />
               {lang === "en" ? "SW" : "EN"}
-            </button>
-            <button onClick={toggleTheme} className="p-2 rounded-md text-muted-foreground hover:text-primary hover:bg-accent">
-              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
           </div>
         </div>
