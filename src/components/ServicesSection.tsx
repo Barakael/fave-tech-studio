@@ -48,7 +48,7 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section id="services" className="py-24 bg-background">
+    <section id="services" className="py-24 section-elevated">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary uppercase tracking-widest">
@@ -70,7 +70,7 @@ const ServicesSection = () => {
           {services.map((s, i) => (
             <div
               key={i}
-              className="group p-8 rounded-2xl glass hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
+              className="group p-8 rounded-2xl bg-card/50 backdrop-blur-sm border border-border/40 hover:border-primary/40 hover:bg-card/80 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/5"
               style={{ animationDelay: `${i * 100}ms` }}
             >
               <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">

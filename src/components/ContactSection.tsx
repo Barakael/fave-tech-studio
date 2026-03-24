@@ -5,7 +5,7 @@ const ContactSection = () => {
   const { t } = useLang();
 
   return (
-    <section id="contact" className="py-24 bg-background">
+    <section id="contact" className="py-24 section-elevated">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary uppercase tracking-widest">
@@ -24,7 +24,6 @@ const ContactSection = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-          {/* Contact info */}
           <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
@@ -55,29 +54,28 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Contact form */}
           <form onSubmit={(e) => e.preventDefault()} className="space-y-4">
             <div className="grid sm:grid-cols-2 gap-4">
               <input
                 type="text"
                 placeholder={t("Your Name", "Jina Lako")}
-                className="w-full px-4 py-3 rounded-lg bg-muted border border-border text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
+                className="w-full px-4 py-3 rounded-lg bg-card/60 border border-border/50 text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 backdrop-blur-sm"
               />
               <input
                 type="email"
                 placeholder={t("Your Email", "Barua Pepe Yako")}
-                className="w-full px-4 py-3 rounded-lg bg-muted border border-border text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
+                className="w-full px-4 py-3 rounded-lg bg-card/60 border border-border/50 text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 backdrop-blur-sm"
               />
             </div>
             <input
               type="text"
               placeholder={t("Subject", "Mada")}
-              className="w-full px-4 py-3 rounded-lg bg-muted border border-border text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
+              className="w-full px-4 py-3 rounded-lg bg-card/60 border border-border/50 text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 backdrop-blur-sm"
             />
             <textarea
               rows={5}
               placeholder={t("Your Message", "Ujumbe Wako")}
-              className="w-full px-4 py-3 rounded-lg bg-muted border border-border text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 resize-none"
+              className="w-full px-4 py-3 rounded-lg bg-card/60 border border-border/50 text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 backdrop-blur-sm resize-none"
             />
             <button
               type="submit"
