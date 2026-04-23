@@ -32,8 +32,8 @@ const AboutSection = () => {
             </h2>
             <p className="text-muted-foreground mb-8 leading-relaxed">
               {t(
-                "Fave Technologies is a Tanzanian software and technology company dedicated to building innovative digital solutions. We combine global best practices with deep local understanding to deliver systems that truly make a difference.",
-                "Fave Technologies ni kampuni ya programu na teknolojia ya Tanzania inayojitolea kujenga suluhisho za kidijitali za ubunifu. Tunachanganya mbinu bora za kimataifa na uelewa wa kina wa ndani kutoa mifumo inayoleta mabadiliko ya kweli."
+                "Wayda Technologies is a Tanzanian software and technology company dedicated to building innovative digital solutions. We combine global best practices with deep local understanding to deliver systems that truly make a difference.",
+                "Wayda Technologies ni kampuni ya programu na teknolojia ya Tanzania inayojitolea kujenga suluhisho za kidijitali za ubunifu. Tunachanganya mbinu bora za kimataifa na uelewa wa kina wa ndani kutoa mifumo inayoleta mabadiliko ya kweli."
               )}
             </p>
 
