@@ -31,7 +31,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-display font-semibold mb-1">Email</h4>
-                <p className="text-muted-foreground text-sm">info@Waydatechnologies.co.tz</p>
+                <p className="text-muted-foreground text-sm">info@wayda.co.tz</p>
               </div>
             </div>
             <div className="flex items-start gap-4">

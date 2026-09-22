@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-xl font-display font-bold text-gradient">Wayda Technologies</div>
           <p className="text-sm text-muted-foreground">
-            © 2025 Wayda Technologies. {t("All rights reserved.", "Haki zote zimehifadhiwa.")}
+            © 2026 Wayda Technologies. {t("All rights reserved.", "Haki zote zimehifadhiwa.")}
           </p>
         </div>
       </div>
